@@ -1,0 +1,8 @@
+{
+  "domains": [
+    "accounts.google.com",
+    "*.corp.local",
+    "esia.gosuslugi.ru"
+  ],
+  "updatedAt": "2025-11-01T12:00:00Z"
+}
